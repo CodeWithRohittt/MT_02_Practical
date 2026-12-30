@@ -1,0 +1,12 @@
+{
+  "name": "mt-02-practical",
+  "version": "1.0.0",
+  "description": "Express.js server that serves HTML pages using the fs module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
